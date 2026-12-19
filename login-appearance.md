@@ -27,6 +27,13 @@ Set the heading, subtitle, heading font, logo height and corner radius. Leave th
 
 If publishing is disabled, check the contrast message. Text against the card, links against the card and button text against the button each need at least 4.5 to 1 contrast. You can still save a draft.
 
+## What do Page, Card and the presets change?
+
+- **Page** sets the background around the form. Remove a full-page background image to see the solid color. **Card** sets the panel behind the fields.
+- **Navy & lime** and **Daylight** are built-in starting palettes. Selecting one replaces the editor colors and mode. Customize the swatches afterward and publish when ready.
+- **Auto** follows the device appearance. For the same custom dark background on every device, choose dark mode.
+- The workspace currently has one published design, one draft and one prior publication. The same design applies to all its OIDC clients. Named personal presets and per-client assignments are not currently available.
+
 ## Which button should I use?
 
 | Goal | Where to go | What happens |
