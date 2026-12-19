@@ -21,12 +21,11 @@ You can toggle and configure this engine in your dashboard settings:
 
 ---
 
-## 🎨 2. Dynamic Custom Branding
+## 2. Hosted login appearance
 
-Keycloak traditionally requires developers to compile custom Java `.jar` files to inject styles and custom templates. Thakol removes this friction by utilizing **dynamic CSS theme overlays** at runtime:
+Choose **Settings & Theme → Appearance** to upload your logo and favicon. Use **Advanced appearance** for colors, background, button style, text and typography. Check both preview sizes, then **Save draft** or **Publish design**.
 
-* **Live Previews**: Adjust colors, themes (Classic, Minimal, Glassmorphic), logo URLs, and favicons directly inside your settings panel.
-* **Instant Refresh**: During a user redirect, the hosted Thakol login interface queries your workspace's branding API in real-time, fetching your custom logo and injecting your theme's HSL color variables instantly.
+[Follow the setup and rollback guide](./login-appearance.md)
 
 ---
 
