@@ -2,6 +2,16 @@
 
 Sign in as the **workspace owner**. Open [Settings & Theme](https://thakol.io/dashboard/settings) and check the workspace name. All apps that use that workspace share its hosted login.
 
+## Customize with your AI assistant
+
+[Install Thakol instructions for your assistant](https://thakol.io/docs/ai-agents#install) or [view the skills on GitHub](https://github.com/thakol/thakol-ai-agents#install). Restart the assistant in your project. Replace the workspace name and sample colors in this request.
+
+> Use the Thakol skill to customize my hosted login for [workspace]. Use #12355B for the card and #B9F23C for the button. Choose accessible text and link colors, check contrast and show both preview sizes. Save a draft only. If you cannot access the dashboard, give me the six hex colors to enter manually.
+
+Installation provides instructions. It does not grant dashboard access. Sign in yourself if your assistant supports browser control. Never paste passwords, tokens or client secrets into the prompt. Otherwise enter the suggested values for Page, Card, Text, Button, Button text and Links under **Appearance → Advanced appearance**.
+
+**Hosted Login Branding** shows the published preview. **Appearance** reopens a saved draft when one exists. Choose **Load live** to compare the published version. Review changes before choosing **Publish design**. Fallback settings are under **Hosted Login Branding → Fallback template, accent and image URLs**.
+
 ## Upload a logo
 
 1. Choose **Appearance**. Drop a file on **Logo**, or use its file picker. Add a square **Favicon** for browser tabs.

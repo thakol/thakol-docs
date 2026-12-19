@@ -11,28 +11,39 @@ validation correctly — and point you at the matching [`thakol-samples`](https:
 
 ## Pick your platform
 
+1. Open a terminal in the project your assistant reads. Choose the command for **one** platform below.
+2. [Review the installer](https://github.com/thakol/thakol-ai-agents/blob/main/install.sh). It replaces same-named files. If you have existing rules such as `AGENTS.md`, install into a temporary folder and merge the instructions manually. For example, run `git clone https://github.com/thakol/thakol-ai-agents` outside your project and merge `codex/AGENTS.md` from that clone.
+3. Restart the assistant in your project. Ask it where to save a private Thakol design. It should point to **Settings & Theme → Appearance → Save draft**.
+
+### Try a color change
+
+> Use the Thakol skill to customize my hosted login for [workspace]. Use #12355B for the card and #B9F23C for the button. Choose accessible text and link colors, check contrast and show both preview sizes. Save a draft only. If you cannot access the dashboard, give me the six hex colors to enter manually.
+
+[See the appearance walkthrough](https://github.com/thakol/thakol-docs/blob/main/login-appearance.md). The skill supplies instructions only. Never share credentials. With browser access, sign in yourself. Without it, use the suggested colors manually.
+
+
 | Platform | Installs | One-line install |
 | :--- | :--- | :--- |
 | [**Claude Code**](https://github.com/thakol/thakol-ai-agents/tree/main/claude) | `thakol-auth` skill + `thakol-auth-integrator` subagent under `.claude/` | `curl -fsSL https://raw.githubusercontent.com/thakol/thakol-ai-agents/main/install.sh \| sh -s -- claude` |
-| [**GitHub Copilot**](https://github.com/thakol/thakol-ai-agents/tree/main/copilot) | `.github/copilot-instructions.md` + `/thakol-auth` prompt | `… \| sh -s -- copilot` |
-| [**Codex / AGENTS.md**](https://github.com/thakol/thakol-ai-agents/tree/main/codex) | `AGENTS.md` at your project root | `… \| sh -s -- codex` |
-| [**Cursor**](https://github.com/thakol/thakol-ai-agents/tree/main/cursor) | `.cursor/rules/thakol-auth.mdc` | `… \| sh -s -- cursor` |
-| [**Windsurf**](https://github.com/thakol/thakol-ai-agents/tree/main/windsurf) | `.windsurf/rules/thakol-auth.md` | `… \| sh -s -- windsurf` |
-| [**Gemini CLI**](https://github.com/thakol/thakol-ai-agents/tree/main/gemini) | `GEMINI.md` | `… \| sh -s -- gemini` |
+| [**GitHub Copilot**](https://github.com/thakol/thakol-ai-agents/tree/main/copilot) | `.github/copilot-instructions.md` + `/thakol-auth` prompt | `curl -fsSL https://raw.githubusercontent.com/thakol/thakol-ai-agents/main/install.sh \| sh -s -- copilot` |
+| [**Codex / AGENTS.md**](https://github.com/thakol/thakol-ai-agents/tree/main/codex) | `AGENTS.md` at your project root | `curl -fsSL https://raw.githubusercontent.com/thakol/thakol-ai-agents/main/install.sh \| sh -s -- codex` |
+| [**Cursor**](https://github.com/thakol/thakol-ai-agents/tree/main/cursor) | `.cursor/rules/thakol-auth.mdc` | `curl -fsSL https://raw.githubusercontent.com/thakol/thakol-ai-agents/main/install.sh \| sh -s -- cursor` |
+| [**Windsurf**](https://github.com/thakol/thakol-ai-agents/tree/main/windsurf) | `.windsurf/rules/thakol-auth.md` | `curl -fsSL https://raw.githubusercontent.com/thakol/thakol-ai-agents/main/install.sh \| sh -s -- windsurf` |
+| [**Gemini CLI**](https://github.com/thakol/thakol-ai-agents/tree/main/gemini) | `GEMINI.md` | `curl -fsSL https://raw.githubusercontent.com/thakol/thakol-ai-agents/main/install.sh \| sh -s -- gemini` |
 
 ## Manual install
 
-Clone the repo and copy your platform's folder into your project root — each folder mirrors the
+Clone the repo outside your project. Merge matching files and copy any missing files into your project root — each folder mirrors the
 exact paths the files need (`.github/`, `.cursor/`, `AGENTS.md`, and so on):
 
 ```sh
 git clone https://github.com/thakol/thakol-ai-agents
-cp -R thakol-ai-agents/copilot/. my-project/      # example: GitHub Copilot
+cat thakol-ai-agents/codex/AGENTS.md   # Review and merge with existing instructions
 ```
 
-## What you'll need
+## For application integration only
 
-Grab these from your Thakol dashboard so the agent can finish:
+Skip this section for styling. When integrating an application, configure the following locally. Never paste a secret into an AI conversation.
 
 - **Issuer** — `https://auth.thakol.io/realms/YOUR_REALM`
 - **Client ID** — the OIDC client you register for the app
