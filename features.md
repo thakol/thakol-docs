@@ -23,7 +23,7 @@ You can toggle and configure this engine in your dashboard settings:
 
 ## 2. Hosted login appearance
 
-Choose **Settings & Theme → Appearance** to upload your logo and favicon. Use **Advanced appearance** for colors, background, button style, text and typography. Check both preview sizes, then **Save draft** or **Publish design**.
+Choose **Settings & Theme → Appearance** to upload your logo and favicon. Use **Advanced appearance** for colors, background, button style, text and typography. Check both preview sizes, then wait for **Draft saved** or choose **Publish changes → Confirm publish**.
 
 [Save named themes, assign clients and import AI JSON](./theme-library.md) · [Follow the setup and rollback guide](./login-appearance.md)
 

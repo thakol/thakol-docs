@@ -5,21 +5,29 @@
 
 Sign in as the **workspace owner**. Open [Settings & Theme](https://thakol.io/dashboard/settings) and check the workspace name. Clients inherit the workspace default unless assigned a published theme.
 
+## Edit a theme safely
+
+- **Theme** opens a saved theme. **+ New theme** starts from a blank design, Navy & lime, Daylight or a copy of an existing design. Name it and choose **Create theme**. New themes start private with no clients.
+- **Design** edits auto-save as a private draft. Wait for **Draft saved** before leaving. If saving fails, use **Retry save**. Before discarding or reloading, copy any changes you need. **Preview live** and **Preview draft** compare versions without changing them.
+- **••• → Duplicate** copies the current saved design and images. **Rename** changes only the name. **Delete** requires moving assigned clients first. You cannot rename or delete the workspace default.
+- **JSON** lets you paste settings. **Apply JSON to preview** immediately starts a private auto-save. Upload images manually in Design.
+- **Publish changes → Confirm publish** makes the saved draft live for the clients shown. **Client assignments** switches clients to the published version separately. Checked rows marked **Already assigned** need no action.
+
 ## Customize with your AI assistant
 
 [Install Thakol instructions for your assistant](https://thakol.io/docs/ai-agents#install) or [view the skills on GitHub](https://github.com/thakol/thakol-ai-agents#install). Restart the assistant in your project. Open your project or provide a redacted screenshot.
 
 > Use the Thakol skill. Inspect my app’s UI or screenshot and return only a version 1 Thakol theme JSON object. Match the colors, heading font and corner radius. Check text and link contrast. Omit images, URLs, client IDs and assignments. I will upload files and publish manually.
 
-Installation provides instructions. It does not grant dashboard access. Sign in yourself if your assistant supports browser control. Never paste passwords, tokens or client secrets into the prompt. Use **Appearance → Import or export theme JSON → Apply JSON to preview**. Upload images manually.
+Installation provides instructions. It does not grant dashboard access. Sign in yourself if your assistant supports browser control. Never paste passwords, tokens or client secrets into the prompt. Use **Appearance → JSON → Apply JSON to preview**. Upload images manually.
 
-**Hosted Login Branding** shows the published preview. **Appearance** reopens a saved draft when one exists. Choose **Load live** to compare the published version. Review changes before choosing **Publish design**. Fallback settings are under **Hosted Login Branding → Fallback template, accent and image URLs**.
+**Hosted Login Branding** shows the published preview. **Appearance** reopens a saved draft when one exists. Choose **Preview live** to compare the published version. Review changes before choosing **Publish changes → Confirm publish**. Fallback settings are under **Hosted Login Branding → Fallback template, accent and image URLs**.
 
 ## Upload a logo
 
 1. Choose **Appearance**. Drop a file on **Logo**, or use its file picker. Add a square **Favicon** for browser tabs.
 2. Choose **Mobile** and **Desktop** to check the preview. A transparent, wide logo works well. Each file can be a PNG, JPEG or WebP up to 5 MB. Export SVG artwork as PNG first.
-3. Choose **Save draft** to keep working privately, or **Publish design** to make the images public. You can publish a logo without enabling advanced appearance.
+3. Wait for **Draft saved** to keep working privately, or choose **Publish changes → Confirm publish** to make the images public. You can publish a logo without enabling advanced appearance.
 4. Start sign-in from your app in a private browser window. Verify the logo and tab icon on a fresh login page.
 
 ## Change colors, fonts and wording
@@ -41,10 +49,10 @@ If publishing is disabled, check the contrast message. Text against the card, li
 
 | Goal | Where to go | What happens |
 | --- | --- | --- |
-| Keep a design private | Appearance → Save draft | The draft reopens next time. Visitors see the published version. |
-| Go live | Appearance → Publish design | The design replaces the current version and clears the draft. |
-| Undo a publication | Appearance → Restore previous → Publish design | Restores one previous version when available. Use Load live to return to the current version before publishing. |
-| Remove all overrides | Appearance → Reset to basic → Publish design | Uses your saved template, accent and image URLs again. |
+| Keep a design private | Appearance → Design (edits auto-save) | The draft reopens next time. Visitors see the published version. |
+| Go live | Appearance → Publish changes → Confirm publish | The design replaces the current version and clears the draft. |
+| Undo a publication | Appearance → ••• → Restore previous version → Publish changes → Confirm publish | Restores one previous version when available. Restoring changes the private draft first. |
+| Remove all overrides | Appearance → ••• → Reset to basic → Publish changes → Confirm publish | Uses your saved template, accent and image URLs again. |
 | Use an existing image URL | Hosted Login Branding → Save Configurations | Saves public HTTPS URLs and fallback styling. Uploaded images take priority. Remove the upload in Appearance and publish to switch back to the URL. |
 
 **Login Policies** controls sign-in methods and security. Leave it unchanged when editing the design. No application deployment or identity-provider changes are needed.

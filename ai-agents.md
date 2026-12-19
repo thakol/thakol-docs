@@ -16,7 +16,7 @@ validation correctly — and point you at the matching [`thakol-samples`](https:
 
 1. Open a terminal in the project your assistant reads. Choose the command for **one** platform below.
 2. [Review the installer](https://github.com/thakol/thakol-ai-agents/blob/main/install.sh). It replaces same-named files. If you have existing rules such as `AGENTS.md`, install into a temporary folder and merge the instructions manually. For example, run `git clone https://github.com/thakol/thakol-ai-agents` outside your project and merge `codex/AGENTS.md` from that clone.
-3. Restart the assistant in your project. Ask it where to save a private Thakol design. It should point to **Settings & Theme → Appearance → Save draft**.
+3. Restart the assistant in your project. Ask it where to save a private Thakol design. It should point to **Settings & Theme → Appearance → Design (edits auto-save)**.
 
 ### Try a color change
 
