@@ -1,14 +1,17 @@
 # Customize your hosted login
 
-Sign in as the **workspace owner**. Open [Settings & Theme](https://thakol.io/dashboard/settings) and check the workspace name. All apps that use that workspace share its hosted login.
+[Theme Library, client assignments and copyable AI JSON](https://github.com/thakol/thakol-docs/blob/main/theme-library.md)
+
+
+Sign in as the **workspace owner**. Open [Settings & Theme](https://thakol.io/dashboard/settings) and check the workspace name. Clients inherit the workspace default unless assigned a published theme.
 
 ## Customize with your AI assistant
 
-[Install Thakol instructions for your assistant](https://thakol.io/docs/ai-agents#install) or [view the skills on GitHub](https://github.com/thakol/thakol-ai-agents#install). Restart the assistant in your project. Replace the workspace name and sample colors in this request.
+[Install Thakol instructions for your assistant](https://thakol.io/docs/ai-agents#install) or [view the skills on GitHub](https://github.com/thakol/thakol-ai-agents#install). Restart the assistant in your project. Open your project or provide a redacted screenshot.
 
-> Use the Thakol skill to customize my hosted login for [workspace]. Use #12355B for the card and #B9F23C for the button. Choose accessible text and link colors, check contrast and show both preview sizes. Save a draft only. If you cannot access the dashboard, give me the six hex colors to enter manually.
+> Use the Thakol skill. Inspect my app’s UI or screenshot and return only a version 1 Thakol theme JSON object. Match the colors, heading font and corner radius. Check text and link contrast. Omit images, URLs, client IDs and assignments. I will upload files and publish manually.
 
-Installation provides instructions. It does not grant dashboard access. Sign in yourself if your assistant supports browser control. Never paste passwords, tokens or client secrets into the prompt. Otherwise enter the suggested values for Page, Card, Text, Button, Button text and Links under **Appearance → Advanced appearance**.
+Installation provides instructions. It does not grant dashboard access. Sign in yourself if your assistant supports browser control. Never paste passwords, tokens or client secrets into the prompt. Use **Appearance → Import or export theme JSON → Apply JSON to preview**. Upload images manually.
 
 **Hosted Login Branding** shows the published preview. **Appearance** reopens a saved draft when one exists. Choose **Load live** to compare the published version. Review changes before choosing **Publish design**. Fallback settings are under **Hosted Login Branding → Fallback template, accent and image URLs**.
 
@@ -29,10 +32,10 @@ If publishing is disabled, check the contrast message. Text against the card, li
 
 ## What do Page, Card and the presets change?
 
-- **Page** sets the background around the form. Remove a full-page background image to see the solid color. **Card** sets the panel behind the fields.
+- **Page background** sets the background around the form. Remove a full-page background image to see the solid color. **Card background** sets the panel behind the fields.
 - **Navy & lime** and **Daylight** are built-in starting palettes. Selecting one replaces the editor colors and mode. Customize the swatches afterward and publish when ready.
 - **Auto** follows the device appearance. For the same custom dark background on every device, choose dark mode.
-- The workspace currently has one published design, one draft and one prior publication. The same design applies to all its OIDC clients. Named personal presets and per-client assignments are not currently available.
+- Each theme has a published version, a private draft and one previous version. Select Workspace default to restore a client to its inherited design.
 
 ## Which button should I use?
 

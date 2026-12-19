@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "enabled": true,
+  "canvas": "#081B30",
+  "card": "#12355B",
+  "text": "#E8EEF7",
+  "button": "#B9F23C",
+  "ink": "#081B30",
+  "link": "#B9F23C",
+  "mode": "dark",
+  "font": "Outfit",
+  "height": 60,
+  "radius": 8,
+  "heading": "Welcome to Matchday",
+  "subtitle": "Sign in to manage your team"
+}

@@ -25,7 +25,7 @@ You can toggle and configure this engine in your dashboard settings:
 
 Choose **Settings & Theme → Appearance** to upload your logo and favicon. Use **Advanced appearance** for colors, background, button style, text and typography. Check both preview sizes, then **Save draft** or **Publish design**.
 
-[Follow the setup and rollback guide](./login-appearance.md)
+[Save named themes, assign clients and import AI JSON](./theme-library.md) · [Follow the setup and rollback guide](./login-appearance.md)
 
 ---
 

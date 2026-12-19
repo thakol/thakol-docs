@@ -1,5 +1,8 @@
 # 🤖 AI Agent Integration
 
+[Theme Library, client assignments and copyable AI JSON](https://github.com/thakol/thakol-docs/blob/main/theme-library.md)
+
+
 Integrate Thakol authentication into your app with the help of your AI coding assistant. The
 [**thakol-ai-agents**](https://github.com/thakol/thakol-ai-agents) repository ships drop-in
 agents/skills for the major AI tools. Each teaches your assistant the exact Thakol OIDC
@@ -17,9 +20,9 @@ validation correctly — and point you at the matching [`thakol-samples`](https:
 
 ### Try a color change
 
-> Use the Thakol skill to customize my hosted login for [workspace]. Use #12355B for the card and #B9F23C for the button. Choose accessible text and link colors, check contrast and show both preview sizes. Save a draft only. If you cannot access the dashboard, give me the six hex colors to enter manually.
+> Use the Thakol skill. Inspect my app’s UI or screenshot and return only a version 1 Thakol theme JSON object. Match the colors, heading font and corner radius. Check text and link contrast. Omit images, URLs, client IDs and assignments. I will upload files and publish manually.
 
-[See the appearance walkthrough](https://github.com/thakol/thakol-docs/blob/main/login-appearance.md). The skill supplies instructions only. Never share credentials. With browser access, sign in yourself. Without it, use the suggested colors manually.
+[See the appearance walkthrough](https://github.com/thakol/thakol-docs/blob/main/login-appearance.md). The skill supplies instructions only. Never share credentials. With browser access, sign in yourself. You can paste the JSON into Appearance and upload files manually.
 
 
 | Platform | Installs | One-line install |

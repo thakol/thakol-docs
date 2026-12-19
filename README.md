@@ -2,7 +2,7 @@
 
 Add hosted sign-in and user management to your application with OpenID Connect (OIDC).
 
-[Upload a logo and customize hosted login](./login-appearance.md) · [Open settings](https://thakol.io/dashboard/settings)
+[Theme Library and AI JSON](./theme-library.md) · [Upload a logo and customize hosted login](./login-appearance.md) · [Open settings](https://thakol.io/dashboard/settings)
 
 ## Start here
 
